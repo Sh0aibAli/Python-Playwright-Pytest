@@ -1,0 +1,7 @@
+base_url: "https://practicetestautomation.com"
+endpoints:
+  login: "/practice-test-login/"
+  logged_in: "/logged-in-successfully/"
+  exceptions: "/practice-test-exceptions/"
+timeouts:
+  default: 10000
